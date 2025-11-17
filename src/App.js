@@ -1,25 +1,31 @@
 import logo from './logo.svg';
 import './App.css';
-
+import Article from './coponent/props';
+import Myinput from './coponent/muinput';
+import ExampleSTATE from './coponent/state/state';
 function App() {
+  const reda=[
+    {name:"mohamed reda",age:"18",college:'ntic'},
+    {name:"ayoub",age:"19",college:'ayacha'},
+    {name:"sayah",age:"19",college:'gezenaya'}
+  ]
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    // <div>
+    // <div className="App">
+    //   {reda.map((re,index)=>(
+    //     <div key={index} >
+    //       <Article name={re.name} age={re.age} college={re.college}/>
+    //     </div>
+    //   ))}
+    // </div>
+    // <Myinput/>
+    // </div>
+    <div>
+      <ExampleSTATE/>
     </div>
   );
+  
 }
+
 
 export default App;
