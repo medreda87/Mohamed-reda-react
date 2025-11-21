@@ -1,8 +1,14 @@
-import logo from './logo.svg';
-import './App.css';
-import Article from './coponent/props';
-import Myinput from './coponent/muinput';
-import ExampleSTATE from './coponent/state/state';
+// import logo from './logo.svg';
+// import './App.css';
+// import Article from './coponent/props';
+// import Myinput from './coponent/muinput';
+// import ExampleSTATE from './coponent/state/state';
+// import ConteurClass from './TP3CLASS/conteur';
+import RecipeList from './tp4/RecipeList';
+// // import Kolxi from './TP3CLASS/kolxi';
+// import Kolxi from './revesion/kolxi';
+import RecipeForm from './tp4/RecipeForm';
+
 function App() {
   const reda=[
     {name:"mohamed reda",age:"18",college:'ntic'},
@@ -10,19 +16,10 @@ function App() {
     {name:"sayah",age:"19",college:'gezenaya'}
   ]
   return (
-    // <div>
-    // <div className="App">
-    //   {reda.map((re,index)=>(
-    //     <div key={index} >
-    //       <Article name={re.name} age={re.age} college={re.college}/>
-    //     </div>
-    //   ))}
-    // </div>
-    // <Myinput/>
-    // </div>
     <div>
-      <ExampleSTATE/>
+<RecipeList/>
     </div>
+   
   );
   
 }
