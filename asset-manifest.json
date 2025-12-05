@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Mohamed-reda-react/static/css/main.e6c13ad2.css",
+    "main.js": "/Mohamed-reda-react/static/js/main.f57151bb.js",
+    "static/js/453.5f1e3255.chunk.js": "/Mohamed-reda-react/static/js/453.5f1e3255.chunk.js",
+    "static/media/image1.png": "/Mohamed-reda-react/static/media/image1.12cf621bead1dd7feb4a.png",
+    "index.html": "/Mohamed-reda-react/index.html",
+    "main.e6c13ad2.css.map": "/Mohamed-reda-react/static/css/main.e6c13ad2.css.map",
+    "main.f57151bb.js.map": "/Mohamed-reda-react/static/js/main.f57151bb.js.map",
+    "453.5f1e3255.chunk.js.map": "/Mohamed-reda-react/static/js/453.5f1e3255.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.f57151bb.js"
+  ]
+}
